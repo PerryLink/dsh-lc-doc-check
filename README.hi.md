@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-lc-doc-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-lc-doc-check-hero-en-light.webp" width="100%" alt="dsh-lc-doc-check बैनर: बाएँ, प्लगइन का नाम, दो पंक्तियों का शीर्षक और आठ नियमों वाली जाँच की मूल्य-पंक्तियाँ; दाएँ, एक प्रस्तुति सूची — हेडर lcNo LC2026-0018, लाभार्थी, USD और expiryAt 2026-04-10, पंक्ति 1 में दस्तावेज़-प्रकार और क्रेडिट-अपेक्षा के खाने खाली (LC-001), प्रस्तुति 2026-03-20 और अंतिम नौभरण 2026-03-15, दोनों समाप्ति 2026-04-10 से बाद की नहीं; नीचे वास्तविक नमूना रन: 0 error / 1 warn / 2 skipped">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-light.webp" width="100%" alt="dsh-lc-doc-check बैनर: बाएँ, प्लगइन का नाम, दो पंक्तियों का शीर्षक और आठ नियमों वाली जाँच की मूल्य-पंक्तियाँ; दाएँ, एक प्रस्तुति सूची — हेडर lcNo LC2026-0018, लाभार्थी, USD और expiryAt 2026-04-10, पंक्ति 1 में दस्तावेज़-प्रकार और क्रेडिट-अपेक्षा के खाने खाली (LC-001), प्रस्तुति 2026-03-20 और अंतिम नौभरण 2026-03-15, दोनों समाप्ति 2026-04-10 से बाद की नहीं; नीचे वास्तविक नमूना रन: 0 error / 1 warn / 2 skipped">
 </picture>
 
 # dsh-lc-doc-check
@@ -45,11 +45,11 @@ dsh plugin --profile <name> add dsh-lc-doc-check
 इंस्टॉल के बाद चैट से `lc_doc_check` कॉल करें; जाँच के लिए स्वयं कमांड लिखने की आवश्यकता नहीं है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-lc-doc-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-lc-doc-check-flow-v5-light.svg" width="100%" alt="dsh-lc-doc-check संरचना: एक ही प्रस्तुति सूची पर तीन पठन-क्षेत्र — हेडर (lcNo, लाभार्थी, currency, expiryAt; LC-006 और LC-007), प्रति-पंक्ति पास (docType, requirement, presented, discrepancy; LC-001, LC-002 और LC-005, तथा LC-003 और LC-004 जो प्रस्तुति तिथि और अंतिम नौभरण तिथि की तुलना साझा expiryAt से करते हैं) और पंक्ति-पार पास (LC-008, अद्वितीय docType); दाईं ओर रिपोर्ट के निकास issues[] और skipped[]: वास्तविक नमूना पंक्ति 1 docType पर एक warn और दो छूटी जाँचें (LC-005 और LC-008) उनके कारण के साथ देता है; खाली issues सूची स्वीकृति नहीं है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-flow-v5-light.svg" width="100%" alt="dsh-lc-doc-check संरचना: एक ही प्रस्तुति सूची पर तीन पठन-क्षेत्र — हेडर (lcNo, लाभार्थी, currency, expiryAt; LC-006 और LC-007), प्रति-पंक्ति पास (docType, requirement, presented, discrepancy; LC-001, LC-002 और LC-005, तथा LC-003 और LC-004 जो प्रस्तुति तिथि और अंतिम नौभरण तिथि की तुलना साझा expiryAt से करते हैं) और पंक्ति-पार पास (LC-008, अद्वितीय docType); दाईं ओर रिपोर्ट के निकास issues[] और skipped[]: वास्तविक नमूना पंक्ति 1 docType पर एक warn और दो छूटी जाँचें (LC-005 और LC-008) उनके कारण के साथ देता है; खाली issues सूची स्वीकृति नहीं है">
 </picture>
 
-![dsh-lc-doc-check का असली टर्मिनल रन](docs/assets/dsh-lc-doc-check-demo.gif)
+![dsh-lc-doc-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

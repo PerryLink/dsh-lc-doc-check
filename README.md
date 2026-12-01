@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-lc-doc-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-lc-doc-check-hero-zh-light.webp" width="100%" alt="dsh-lc-doc-check 横幅：左侧是插件名、两行标题「信用证交单 / 逐条核对」与「八条规则只读一份交单核对表」等价值说明；右侧是一份信用证交单核对表——表头 lcNo LC2026-0018、受益人、USD 与 expiryAt 2026-04-10，第 1 行的单据种类与信用证要求两栏为空（LC-001），交单日 2026-03-20 与最迟装运日 2026-03-15 各自不晚于有效期 2026-04-10；底部是真实样例的 0 error / 1 warn / 2 skipped">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-zh-light.webp" width="100%" alt="dsh-lc-doc-check 横幅：左侧是插件名、两行标题「信用证交单 / 逐条核对」与「八条规则只读一份交单核对表」等价值说明；右侧是一份信用证交单核对表——表头 lcNo LC2026-0018、受益人、USD 与 expiryAt 2026-04-10，第 1 行的单据种类与信用证要求两栏为空（LC-001），交单日 2026-03-20 与最迟装运日 2026-03-15 各自不晚于有效期 2026-04-10；底部是真实样例的 0 error / 1 warn / 2 skipped">
 </picture>
 
 # dsh-lc-doc-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-lc-doc-check
 
 ## 它是什么
 
-![dsh-lc-doc-check 真实终端运行](docs/assets/dsh-lc-doc-check-demo.gif)
+![dsh-lc-doc-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -51,8 +51,8 @@ dsh plugin --profile <name> add dsh-lc-doc-check
 装好后在对话里调用 `lc_doc_check`，不用自己写命令行。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-lc-doc-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-lc-doc-check-flow-v5-light.svg" width="100%" alt="dsh-lc-doc-check 结构图：同一份交单核对表的三条读取泳道——表头（lcNo、受益人、currency、expiryAt；LC-006 与 LC-007）、逐行（单据种类、信用证要求、提交情况、不符点；LC-001、LC-002、LC-005，并以 LC-003 / LC-004 比较交单日与最迟装运日，二者共用表头或行内的 expiryAt）、跨行（LC-008 单据种类唯一）；右侧是报告出口 issues[] 与 skipped[]：真实样例为第 1 行 docType 的一条 warn 与 LC-005、LC-008 两条 skipped，未执行的检查逐条写明原因，空 issues 不等于通过">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-flow-v5-light.svg" width="100%" alt="dsh-lc-doc-check 结构图：同一份交单核对表的三条读取泳道——表头（lcNo、受益人、currency、expiryAt；LC-006 与 LC-007）、逐行（单据种类、信用证要求、提交情况、不符点；LC-001、LC-002、LC-005，并以 LC-003 / LC-004 比较交单日与最迟装运日，二者共用表头或行内的 expiryAt）、跨行（LC-008 单据种类唯一）；右侧是报告出口 issues[] 与 skipped[]：真实样例为第 1 行 docType 的一条 warn 与 LC-005、LC-008 两条 skipped，未执行的检查逐条写明原因，空 issues 不等于通过">
 </picture>
 
 ## 三步上手

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-lc-doc-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-lc-doc-check-hero-en-light.webp" width="100%" alt="dsh-lc-doc-check banner: left, the plugin name, a two-line title and the value lines of the eight-rule check; right, one presentation checklist — header lcNo LC2026-0018, beneficiary, USD and expiryAt 2026-04-10, row 1 with the document-type and requirement cells empty (LC-001), presented 2026-03-20 and latest shipment 2026-03-15 each not later than the expiry 2026-04-10; below, the real sample run: 0 error / 1 warn / 2 skipped">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-light.webp" width="100%" alt="dsh-lc-doc-check banner: left, the plugin name, a two-line title and the value lines of the eight-rule check; right, one presentation checklist — header lcNo LC2026-0018, beneficiary, USD and expiryAt 2026-04-10, row 1 with the document-type and requirement cells empty (LC-001), presented 2026-03-20 and latest shipment 2026-03-15 each not later than the expiry 2026-04-10; below, the real sample run: 0 error / 1 warn / 2 skipped">
 </picture>
 
 # dsh-lc-doc-check
@@ -47,8 +47,8 @@ It only does the mechanical side: it does not interpret credit terms, does not c
 Once installed, you call `lc_doc_check` from the chat; no command line is needed for the check itself.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-lc-doc-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-lc-doc-check-flow-v5-light.svg" width="100%" alt="dsh-lc-doc-check structure: three reading scopes over one presentation checklist — the header (lcNo, beneficiary, currency, expiryAt; LC-006 and LC-007), the per-row pass (docType, requirement, presented, discrepancy; LC-001, LC-002 and LC-005, plus LC-003 and LC-004 comparing the presentation date and the latest shipment date against the shared expiryAt) and the cross-row pass (LC-008, unique docType); on the right, the report outlets issues[] and skipped[]: the real sample gives one warn at row 1 docType plus two skipped checks (LC-005 and LC-008) with their reasons; an empty issues list is not a pass">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-flow-v5-light.svg" width="100%" alt="dsh-lc-doc-check structure: three reading scopes over one presentation checklist — the header (lcNo, beneficiary, currency, expiryAt; LC-006 and LC-007), the per-row pass (docType, requirement, presented, discrepancy; LC-001, LC-002 and LC-005, plus LC-003 and LC-004 comparing the presentation date and the latest shipment date against the shared expiryAt) and the cross-row pass (LC-008, unique docType); on the right, the report outlets issues[] and skipped[]: the real sample gives one warn at row 1 docType plus two skipped checks (LC-005 and LC-008) with their reasons; an empty issues list is not a pass">
 </picture>
 
 ## Three-step setup
@@ -141,7 +141,7 @@ Search "Customs Compliance Suite" in WorkBuddy / Coze (this check is one part of
 
 ### Examples
 
-![dsh-lc-doc-check: real terminal run](docs/assets/dsh-lc-doc-check-demo.gif)
+![dsh-lc-doc-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

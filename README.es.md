@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-lc-doc-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-lc-doc-check-hero-en-light.webp" width="100%" alt="Banner de dsh-lc-doc-check: a la izquierda, el nombre del complemento, un título en dos líneas y las líneas de valor de las ocho reglas; a la derecha, una lista de presentación —cabecera lcNo LC2026-0018, beneficiario, USD y expiryAt 2026-04-10, fila 1 con las celdas de tipo de documento y exigencia vacías (LC-001), presentación 2026-03-20 y embarque 2026-03-15, ambas no posteriores al vencimiento 2026-04-10—; abajo, la ejecución real de muestra: 0 error / 1 warn / 2 skipped">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-light.webp" width="100%" alt="Banner de dsh-lc-doc-check: a la izquierda, el nombre del complemento, un título en dos líneas y las líneas de valor de las ocho reglas; a la derecha, una lista de presentación —cabecera lcNo LC2026-0018, beneficiario, USD y expiryAt 2026-04-10, fila 1 con las celdas de tipo de documento y exigencia vacías (LC-001), presentación 2026-03-20 y embarque 2026-03-15, ambas no posteriores al vencimiento 2026-04-10—; abajo, la ejecución real de muestra: 0 error / 1 warn / 2 skipped">
 </picture>
 
 # dsh-lc-doc-check
@@ -45,11 +45,11 @@ Solo cubre la parte mecánica: no interpreta las cláusulas del crédito, no com
 Una vez instalado, llame a `lc_doc_check` desde el chat; para la comprobación en sí no hace falta escribir comandos.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-lc-doc-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-lc-doc-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-lc-doc-check: tres ámbitos de lectura sobre una misma lista de presentación — la cabecera (lcNo, beneficiario, currency, expiryAt; LC-006 y LC-007), la pasada por fila (docType, requirement, presented, discrepancy; LC-001, LC-002 y LC-005, más LC-003 y LC-004 comparando la fecha de presentación y la fecha límite de embarque con el expiryAt compartido) y la pasada entre filas (LC-008, docType único); a la derecha, las salidas issues[] y skipped[]: la muestra real da un warn en la fila 1 docType y dos comprobaciones omitidas (LC-005 y LC-008) con su motivo; una lista issues vacía no es un aprobado">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-lc-doc-check: tres ámbitos de lectura sobre una misma lista de presentación — la cabecera (lcNo, beneficiario, currency, expiryAt; LC-006 y LC-007), la pasada por fila (docType, requirement, presented, discrepancy; LC-001, LC-002 y LC-005, más LC-003 y LC-004 comparando la fecha de presentación y la fecha límite de embarque con el expiryAt compartido) y la pasada entre filas (LC-008, docType único); a la derecha, las salidas issues[] y skipped[]: la muestra real da un warn en la fila 1 docType y dos comprobaciones omitidas (LC-005 y LC-008) con su motivo; una lista issues vacía no es un aprobado">
 </picture>
 
-![dsh-lc-doc-check: ejecución real de terminal](docs/assets/dsh-lc-doc-check-demo.gif)
+![dsh-lc-doc-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 
