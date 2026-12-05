@@ -11,8 +11,6 @@
 
 Um verificador de host puro para examinadores de créditos documentários: lê o cabeçalho do crédito mais uma linha por cláusula, aplica um pacote de regras versionado à completude e à coerência interna de datas dessa lista e apenas enumera diferenças — sem parecer de conformidade nem atribuição de responsabilidade.
 
-Última verificação: DeepSeek Harness.
-
 Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
