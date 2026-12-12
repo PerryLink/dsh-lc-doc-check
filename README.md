@@ -7,13 +7,13 @@
 
 # dsh-lc-doc-check
 
-当前版本 `0.2.15`。
+当前版本 `0.2.16`。
 
 **把一份信用证交单核对表逐条过筛，指出哪一行、哪一栏缺什么、哪两个日期对不上。**
 
 面向信用证审单岗的纯主机端核查器：读入信用证表头与逐条条款，用版本化规则包核对这份核对表自身的齐备性与内部日期一致性，只列差异，不判合规、不认定责任。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
