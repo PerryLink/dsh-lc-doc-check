@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-light.webp" width="100%" alt="dsh-lc-doc-check बैनर: बाएँ, प्लगइन का नाम, दो पंक्तियों का शीर्षक और आठ नियमों वाली जाँच की मूल्य-पंक्तियाँ; दाएँ, एक प्रस्तुति सूची — हेडर lcNo LC2026-0018, लाभार्थी, USD और expiryAt 2026-04-10, पंक्ति 1 में दस्तावेज़-प्रकार और क्रेडिट-अपेक्षा के खाने खाली (LC-001), प्रस्तुति 2026-03-20 और अंतिम नौभरण 2026-03-15, दोनों समाप्ति 2026-04-10 से बाद की नहीं; नीचे वास्तविक नमूना रन: 0 error / 1 warn / 2 skipped">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-tool-card-2026-12-13.png" width="100%" alt="dsh-lc-doc-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में lc_doc_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल की वास्तविक आउटपुट रिपोर्ट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>lc_doc_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में नमूना प्रस्तुति-चेकलिस्ट का निरपेक्ष पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (LC-001: पंक्ति 1 में docType और requirement खाली, स्तर warn; LC-005 के लिए discrepancy शब्दावली नहीं है और LC-008 लागू नहीं क्योंकि docType कॉलम नहीं है — दोनों "नहीं चला" में)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-lc-doc-check
+
+वर्तमान संस्करण `0.2.20`।
 
 **साख-पत्र की एक प्रस्तुति सूची को पंक्ति-दर-पंक्ति ऐसी सूची में बदलें जिसमें दिखे कि क्या छूटा है, कहाँ छूटा है और क्या ठीक करना है।**
 
@@ -367,6 +368,8 @@ pnpm run check:citations         # नियम-पैक उद्धरण ज
 node ../scripts/sync-shared.mjs dsh-lc-doc-check   # ../_shared से src/shared ताज़ा करें
 pnpm pack                        # प्रकाशित tarball
 ```
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-lc-doc-check-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 `lib/` बिल्ड आर्टिफ़ैक्ट है (gitignored) और npm पैकेज के भीतर जाता है; रेपो के `samples/quickstart` से पहले `pnpm run build` चलाएँ। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) बनाता है (Python + Pillow, CJK फ़ॉन्ट जाँच के साथ, फ़ॉन्ट न मिलने पर त्रुटि); यह चार hero WebP (zh/en × हल्का/गहरा) और दो 1100x660 फ़्लो SVG देता है, और दोबारा चलाया जा सकता है:
 

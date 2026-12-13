@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-en-light.webp" width="100%" alt="Banner de dsh-lc-doc-check: a la izquierda, el nombre del complemento, un título en dos líneas y las líneas de valor de las ocho reglas; a la derecha, una lista de presentación —cabecera lcNo LC2026-0018, beneficiario, USD y expiryAt 2026-04-10, fila 1 con las celdas de tipo de documento y exigencia vacías (LC-001), presentación 2026-03-20 y embarque 2026-03-15, ambas no posteriores al vencimiento 2026-04-10—; abajo, la mockup ilustrativo (salida real renderizada) de muestra: 0 error / 1 warn / 2 skipped">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-lc-doc-check: la llamada lc_doc_check expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de salida real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>lc_doc_check</code> — la ruta absoluta de la lista de verificación de presentación de muestra como entrada y el informe Markdown real de la herramienta como salida (LC-001: la fila 1 tiene docType y requirement vacíos, nivel warn; LC-005 no tiene vocabulario de discrepancy y LC-008 no aplica porque no hay columna docType, ambas figuran como no ejecutadas). La sesión es un fixture construido a partir de la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-lc-doc-check
+
+Versión actual `0.2.20`.
 
 **Convierta una lista de presentación de un crédito documentario en una lista, fila por fila, de lo que falta, dónde y qué corregir.**
 
@@ -367,6 +368,8 @@ pnpm run check:citations         # comprobación de citas del paquete de reglas
 node ../scripts/sync-shared.mjs dsh-lc-doc-check   # refrescar src/shared desde ../_shared
 pnpm pack                        # el tarball publicado
 ```
+
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-lc-doc-check-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 `lib/` es un artefacto de compilación (gitignored) y viaja dentro del paquete npm; ejecute `pnpm run build` antes del `samples/quickstart` del repositorio. Las imágenes del README las genera [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow, con una sonda de fuentes CJK que aborta si no encuentra ninguna); emite cuatro hero WebP (zh/en × claro/oscuro) y los dos SVG de flujo de 1100x660, y se puede volver a ejecutar:
 

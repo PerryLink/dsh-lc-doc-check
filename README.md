@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-hero-zh-light.webp" width="100%" alt="dsh-lc-doc-check 横幅：左侧是插件名、两行标题「信用证交单 / 逐条核对」与「八条规则只读一份交单核对表」等价值说明；右侧是一份信用证交单核对表——表头 lcNo LC2026-0018、受益人、USD 与 expiryAt 2026-04-10，第 1 行的单据种类与信用证要求两栏为空（LC-001），交单日 2026-03-20 与最迟装运日 2026-03-15 各自不晚于有效期 2026-04-10；底部是真实样例的 0 error / 1 warn / 2 skipped">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-tool-card-2026-12-13.png" width="100%" alt="dsh-lc-doc-check 真实工具结果卡片：DeepSeek Harness Web UI 中 lc_doc_check 工具调用展开后的输入参数与真实输出报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>lc_doc_check</code> 工具结果的真实渲染——输入是样例交单核对表的绝对路径，输出是工具真实返回的 Markdown 核对报告（LC-001：第 1 行 docType、requirement 都为空，level warn；LC-005 未配置 discrepancy 取值、LC-008 材料没有 docType 列，两项列入未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-lc-doc-check
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **把一份信用证交单核对表逐条过筛，指出哪一行、哪一栏缺什么、哪两个日期对不上。**
 
@@ -369,6 +368,8 @@ pnpm run check:citations         # 规则库引用核验
 node ../scripts/sync-shared.mjs dsh-lc-doc-check   # 从 ../_shared 刷新 src/shared
 pnpm pack                        # 发布 tarball
 ```
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-lc-doc-check-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 `lib/` 是构建产物（gitignored），npm 包内已包含；仓库内跑 `samples/quickstart` 前先 `pnpm run build`。配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow，CJK 字体探测缺失即报错）：四张 hero WebP（中英 × 深浅）与两版 1100×660 结构图 SVG，可重复执行：
 
