@@ -7,7 +7,7 @@
 
 # dsh-lc-doc-check
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **把一份信用证交单核对表逐条过筛，指出哪一行、哪一栏缺什么、哪两个日期对不上。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-lc-doc-check
 
 ## 它是什么
 
-![dsh-lc-doc-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-demo.gif)
+![dsh-lc-doc-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-lc-doc-check` 读取一份信用证交单核对表——信用证表头加每条条款一行——核对这份核对表自身的齐备与内部一致：每条条款是否写明单据种类与信用证要求、是否记录了提交情况、交单日期是否不晚于有效期、最迟装运日是否不晚于有效期、不符点标记是否取自你配置的取值清单、表头是否声明信用证号与受益人、币制是否写成三位字母代码、单据种类是否重复。
 

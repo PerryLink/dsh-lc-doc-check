@@ -7,7 +7,7 @@
 
 # dsh-lc-doc-check
 
-Current version `0.2.18`.
+Current version `0.2.19`.
 
 **Turn one letter-of-credit presentation checklist into a row-by-row list of what is missing, where, and what to fix.**
 
@@ -141,9 +141,9 @@ Search "Customs Compliance Suite" in WorkBuddy / Coze (this check is one part of
 
 ### Examples
 
-![dsh-lc-doc-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-demo.gif)
+![dsh-lc-doc-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-lc-doc-check/main/docs/assets/dsh-lc-doc-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 The table below covers the common questions; the detailed output follows it.
 
