@@ -97,7 +97,7 @@ rules:
       也不核对"有效期地点"等条件 —— 那些需要 UCP600 的逐字条文，本规则库未取得。
 
   - id: LC-004
-    title: 装运日期应不晚于最迟装运日
+    title: 最迟装运日应不晚于信用证有效期
     severity: warn
     basis:
       document: 《跟单信用证统一惯例》（UCP600）
