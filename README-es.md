@@ -6,7 +6,7 @@
 
 # dsh-lc-doc-check
 
-Versión actual `0.2.22`.
+Versión actual `0.2.23`.
 
 **Convierta una lista de presentación de un crédito documentario en una lista, fila por fila, de lo que falta, dónde y qué corregir.**
 
