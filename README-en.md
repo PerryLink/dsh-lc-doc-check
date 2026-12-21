@@ -6,7 +6,7 @@
 
 # dsh-lc-doc-check
 
-Current version `0.2.23`.
+Current version `0.2.24`.
 
 **Turn one letter-of-credit presentation checklist into a row-by-row list of what is missing, where, and what to fix.**
 
