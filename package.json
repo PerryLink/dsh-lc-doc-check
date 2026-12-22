@@ -1,6 +1,6 @@
 {
   "name": "dsh-lc-doc-check",
-  "version": "0.2.24",
+  "version": "0.2.25",
   "description": "DeepSeek Harness 纯本地只读信用证交单核对表插件，核对单据种类、信用证要求、提交情况、交单与装运期限、不符点口径、表头要素与币制格式并输出差异清单",
   "type": "module",
   "main": "lib/index.mjs",
