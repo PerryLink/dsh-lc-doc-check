@@ -1,7 +1,7 @@
 {
   "name": "dsh-lc-doc-check",
   "version": "0.2.24",
-  "description": "信用证单据条款核对（按单据种类、份数、期限与不符点核对交单自洽，仅提示差异，不作出定性结论）",
+  "description": "DeepSeek Harness 纯本地只读信用证交单核对表插件，核对单据种类、信用证要求、提交情况、交单与装运期限、不符点口径、表头要素与币制格式并输出差异清单",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -29,7 +29,8 @@
     "docs/assets/quickstart.png",
     "docs/assets/dsh-lc-doc-check-tool-card-2026-12-13.png",
     "samples",
-    "TROUBLESHOOTING.md"
+    "TROUBLESHOOTING.md",
+    "docs/*.md"
   ],
   "scripts": {
     "check": "pnpm run typecheck && pnpm test && pnpm run check:citations && pnpm run check:readmes && pnpm run verify:self-contained && pnpm run check:lockfile",
@@ -70,7 +71,9 @@
     "dsh",
     "dsh-plugin",
     "cordis",
-    "doc"
+    "letter-of-credit",
+    "ucp600",
+    "trade-finance"
   ],
   "author": {
     "name": "PerryLink"
