@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "L/C document check",
-    "description": "Turn one letter-of-credit presentation checklist into a row-by-row list of what is missing, where, and what to fix."
+    "description": "Turn one letter-of-credit presentation checklist into a row-by-row list of what is missing, where, and what to fix.",
+    "detail": "docs/MARKET-en.md"
   }
 }
